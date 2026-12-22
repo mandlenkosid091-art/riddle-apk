@@ -17,6 +17,3 @@ jobs:
         with:
           name: riddle-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-git add .github/workflows/build.yml
-git commit -m "Fix yaml on"
-git push
